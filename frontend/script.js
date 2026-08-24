@@ -1,5 +1,5 @@
 async function buscarFilmes() {
-    const resposta = await fetch("3333")
+    const resposta = await fetch("https://marcio1.vercel.app/")
     const filmes = await resposta.json()
     const sectionFilmes = document.querySelector(".filmes")
     
